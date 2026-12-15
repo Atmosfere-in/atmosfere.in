@@ -16,7 +16,7 @@ export default function PrivacyPolicy() {
     <article className={styles.article}>
       <span className="eyebrow">Atmosfere</span>
       <h1 className={styles.title}>Privacy Policy</h1>
-      <p className={styles.updated}>Last updated: November 2026</p>
+      <p className={styles.updated}>Last updated: December 2026</p>
 
       <h2>What we collect</h2>
       <p>We collect the information you choose to share with us:</p>
@@ -44,10 +44,11 @@ export default function PrivacyPolicy() {
 
       <h2>Advertising and measurement</h2>
       <p>
-        This site uses the Meta Pixel, a tool from Meta (Facebook and Instagram). It uses cookies to record
-        visits to our pages, so we can measure our advertising and show our ads to people who have visited
-        the site. Meta handles this information under its own privacy policy. You can change how ads are
-        shown to you in your Facebook or Instagram ad settings, or block cookies in your browser.
+        This site uses the Meta Pixel, a tool from Meta (Facebook and Instagram), and the Google tag, a tool
+        from Google used for Google Ads. They use cookies to record visits to our pages, so we can measure
+        our advertising and show our ads to people who have visited the site. Meta and Google handle this
+        information under their own privacy policies. You can change how ads are shown to you in your
+        Facebook, Instagram or Google ad settings, or block cookies in your browser.
       </p>
 
       <h2>How long we keep it</h2>
