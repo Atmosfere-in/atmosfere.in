@@ -38,7 +38,8 @@ export default function PrivacyPolicy() {
       <h2>Services we use</h2>
       <p>
         Our enquiry form opens WhatsApp with your details filled in, so the message is sent through WhatsApp
-        under its own privacy policy. Meeting bookings are handled by Calendly. Images on this site are served
+        under its own privacy policy. The same details are saved to a Google Sheet that only our team can
+        open, so no enquiry is missed. Meeting bookings are handled by Calendly. Images on this site are served
         by third-party image hosts.
       </p>
 

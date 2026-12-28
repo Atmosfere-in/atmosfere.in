@@ -11,8 +11,9 @@ const MAX_PHOTOS = 10;
 
 // "Book a consultation" popup, shared by /spaces and /hospitality. Any link
 // on the page pointing at one of `triggers` opens it instead of navigating.
-// Two tabs: an enquiry form (default) that hands the details to WhatsApp,
-// and the studio's Calendly booking calendar.
+// Two tabs: an enquiry form (default) that hands the details to WhatsApp
+// and copies them to the studio's Google Sheet, and the studio's Calendly
+// booking calendar.
 export default function ConsultModal({
   triggers,
   vertical,
@@ -230,6 +231,26 @@ function EnquiryForm({ vertical, showType }) {
     } else if (photos.length) {
       lines.push(`Photos: ${photos.length} (attaching in this chat)`);
     }
+
+    // The same details go to the studio's Google Sheet as one row. It is not
+    // waited for and a failure is ignored: WhatsApp must open either way.
+    // `keepalive` lets the request finish if the phone switches to WhatsApp.
+    fetch("/api/consult-lead", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      keepalive: true,
+      body: JSON.stringify({
+        vertical,
+        name: data.get("name"),
+        phone: data.get("phone"),
+        area: data.get("area"),
+        location: data.get("location"),
+        type: showType ? data.get("type") : "",
+        photos: links ?? [],
+        photoNote: photos.length && !links?.length ? `${photos.length} (attached in WhatsApp)` : "",
+        page: window.location.pathname,
+      }),
+    }).catch(() => {});
 
     const href = `https://wa.me/${contact.consultWhatsapp}?text=${encodeURIComponent(lines.join("\n"))}`;
     if (win) win.location.href = href;
