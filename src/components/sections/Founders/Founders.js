@@ -15,7 +15,7 @@ export default function Founders({ eyebrow, title, people }) {
 
         <div className={styles.grid}>
           {people.map((person, i) => (
-            <figure key={person.role} className={styles.founder}>
+            <figure key={person.name} className={styles.founder}>
               <div className={`${styles.portrait} reveal-image`} style={{ "--reveal-delay": `${i * 150}ms` }}>
                 <Image
                   src={person.image.src}

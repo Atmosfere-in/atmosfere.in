@@ -1,16 +1,16 @@
 import PageHero from "@/components/pages/PageHero/PageHero";
 import Principles from "@/components/pages/Principles/Principles";
 import About from "@/components/sections/About/About";
-import Founders from "@/components/sections/Founders/Founders";
+import FounderProfiles from "@/components/pages/FounderProfiles/FounderProfiles";
 import ClosingCta from "@/components/sections/ClosingCta/ClosingCta";
 import { aboutPage } from "@/data/spacesPages";
-import { founders, closing } from "@/data/spaces";
+import { closing } from "@/data/spaces";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "About Us — Turnkey Interior Design Studio, Noida",
+  title: "About Us — Interior Architecture & Design Studio, Noida",
   description:
-    "Atmosfere Spaces is a turnkey interior design studio in Noida: the people who design your space are the people who build it.",
+    "Atmosfere is a design-led interior architecture and spatial design practice in Noida, founded by Mohak Goel and Ar. Vivek Sharma.",
   path: "/spaces/about",
 });
 
@@ -20,7 +20,7 @@ export default function SpacesAbout() {
       <PageHero size="short" {...aboutPage.hero} />
       <About {...aboutPage.story} />
       <Principles {...aboutPage.principles} />
-      <Founders {...founders} />
+      <FounderProfiles {...aboutPage.founders} />
       <ClosingCta {...closing} />
     </main>
   );

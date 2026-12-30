@@ -15,6 +15,12 @@
   color: var(--color-charcoal);
 }
 
+.intro {
+  margin-top: var(--space-3);
+  line-height: 1.7;
+  color: var(--color-stone-600);
+}
+
 .grid {
   display: grid;
   grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr));
@@ -50,8 +56,21 @@
   color: var(--color-stone-600);
 }
 
+/* Four across becomes two by two on laptops and tablets. */
+@media (max-width: 1100px) {
+  .four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 900px) {
   .grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }

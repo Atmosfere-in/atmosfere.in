@@ -1,8 +1,12 @@
 import { unsplash } from "@/lib/images";
 import { process } from "@/data/spaces";
+import { studio, founderProfiles } from "@/data/about";
+
+const [mohak, vivek] = founderProfiles.people;
 
 // Content for /spaces/process and /spaces/about. Durations and figures are
-// typical ranges, to be confirmed by the studio.
+// typical ranges, to be confirmed by the studio. The About words are the
+// studio's own text (data/about.js), shared with /hospitality/about.
 
 const [consult, design, execute, handover] = process.steps;
 
@@ -113,9 +117,7 @@ export const aboutPage = {
       { label: "Spaces", href: "/spaces" },
       { label: "About", href: "/spaces/about" },
     ],
-    title: "A design studio that builds what it draws.",
-    intro:
-      "Atmosfere Spaces is a turnkey interior studio for homes and workplaces — one team from the first sketch to the final styled shelf.",
+    ...studio.hero,
     // The studio's own render (the Rise Resorts villa): living and dining
     // as one bright room, opening to the garden.
     image: {
@@ -125,12 +127,7 @@ export const aboutPage = {
     },
   },
   story: {
-    eyebrow: "Our Story",
-    title: "Design and build, under one roof.",
-    body: [
-      "Atmosfere began with a simple frustration: beautiful drawings that never quite became beautiful rooms. Somewhere between the designer and the contractor, the details were always lost.",
-      "So we built a studio where the people who design your space are the people who build it — with our own site team, our own joinery workshop and one point of contact from start to finish.",
-    ],
+    ...studio.story,
     // The studio's own render (Tower 10 – 202): the living room under its
     // branching chandelier.
     image: {
@@ -139,21 +136,23 @@ export const aboutPage = {
     },
     link: { label: "See our projects", href: "/spaces/projects" },
   },
-  principles: {
-    eyebrow: "What we believe",
-    title: "Three promises we make on every project.",
-    items: [
+  principles: studio.principles,
+  founders: {
+    ...founderProfiles,
+    people: [
       {
-        title: "What you approve is what you get.",
-        text: "Every room is drawn, visualised and priced before work begins, so the finished space matches the design you signed off.",
+        ...mohak,
+        image: {
+          src: "/images/founders/mohak-goel-seated.jpg",
+          alt: "Mohak Goel, founder of Atmosfere, seated on a cream sofa in a black jacket",
+        },
       },
       {
-        title: "One team, start to finish.",
-        text: "No hand-offs between designer and contractor. The same people carry your project from brief to handover.",
-      },
-      {
-        title: "Built to last, not to photograph.",
-        text: "We choose materials and details for how they'll feel in ten years, not just how they look on the day we leave.",
+        ...vivek,
+        image: {
+          src: "/images/founders/vivek-sharma-seated.jpg",
+          alt: "Ar. Vivek Sharma, co-founder of Atmosfere, seated on a cream sofa in a sand jacket",
+        },
       },
     ],
   },

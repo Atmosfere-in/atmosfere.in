@@ -91,6 +91,10 @@ export const businessLd = {
         addressCountry: "IN",
       },
       areaServed: ["Noida", "Greater Noida", "Ghaziabad", "Delhi", "Delhi NCR"],
+      founder: [
+        { "@type": "Person", name: "Mohak Goel", jobTitle: "Founder & Interior Architect" },
+        { "@type": "Person", name: "Vivek Sharma", jobTitle: "Co-Founder & Architect" },
+      ],
       sameAs: [contact.instagram.href],
     },
     {

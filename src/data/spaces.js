@@ -183,22 +183,22 @@ export const founders = {
       // Mohak Goel: BA (Hons) Interior Architecture & Design, Kingston
       // University; founded Atmosfere in Noida in 2023.
       name: "Mohak Goel",
-      role: "Co-founder",
+      role: "Founder & Interior Architect",
       quote:
         "Good design is quiet. It is felt in the proportion of a space, in the way light moves through it, in how naturally it fits the people who use it. We design for that feeling, not for the photograph.",
       image: {
         src: "/images/founders/mohak-goel-seated.jpg",
-        alt: "Mohak Goel, co-founder of Atmosfere, seated on a cream sofa in a black jacket",
+        alt: "Mohak Goel, founder of Atmosfere, seated on a cream sofa in a black jacket",
       },
     },
     {
-      name: "Vivek Sharma",
+      name: "Ar. Vivek Sharma",
       role: "Co-founder",
       quote:
         "Every space we create is built exactly as it was designed. One team carries the idea from the first drawing to the final finish, so nothing is lost in between and what you imagined is what you walk into.",
       image: {
         src: "/images/founders/vivek-sharma-seated.jpg",
-        alt: "Vivek Sharma, co-founder of Atmosfere, seated on a cream sofa in a sand jacket",
+        alt: "Ar. Vivek Sharma, co-founder of Atmosfere, seated on a cream sofa in a sand jacket",
       },
     },
   ],
